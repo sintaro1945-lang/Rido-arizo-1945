@@ -6,14 +6,14 @@
   --font-serif: "Cormorant Garamond", serif;
   
   --color-gold: #D4AF37;
-  --color-navy: #000080;
-  --color-luxury-black: #0A0A0A;
-  --color-luxury-white: #F5F2ED;
+  --color-batik-brown: #3E2723;
+  --color-batik-cream: #FFF8E1;
+  --color-luxury-black: #1A1A1A;
 }
 
 @layer base {
   body {
-    @apply bg-luxury-black text-luxury-white font-sans antialiased;
+    @apply bg-batik-brown text-batik-cream font-sans antialiased;
   }
   
   h1, h2, h3, h4, h5, h6 {
@@ -21,10 +21,19 @@
   }
 }
 
+.batik-pattern {
+  background-image: url("https://www.transparenttextures.com/patterns/batik.png");
+  background-repeat: repeat;
+}
+
 .glass-card {
-  @apply bg-white/5 backdrop-blur-lg border border-white/10;
+  @apply bg-black/20 backdrop-blur-lg border border-white/10;
 }
 
 .text-gradient-gold {
   @apply bg-clip-text text-transparent bg-linear-to-r from-[#BF953F] via-[#FCF6BA] to-[#B38728];
+}
+
+.batik-overlay {
+  background: radial-gradient(circle, rgba(62,39,35,0.7) 0%, rgba(26,26,26,0.9) 100%);
 }
